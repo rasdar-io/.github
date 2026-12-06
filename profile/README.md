@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://rasdar-io.github.io/RasdTerm-releases/">
+  <a href="https://rasdar-io.web.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/banner-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/banner-light.svg">
@@ -14,8 +14,8 @@
   </p>
 
   <p>
-    <a href="https://rasdar-io.github.io/RasdTerm-releases/">
-      <img src="https://img.shields.io/badge/Website-rasdar--io.github.io-0E9F8E?style=flat-square&logo=googlechrome&logoColor=white" alt="Website">
+    <a href="https://rasdar-io.web.app/">
+      <img src="https://img.shields.io/badge/Website-rasdar--io.web.app-0E9F8E?style=flat-square&logo=googlechrome&logoColor=white" alt="Website">
     </a>
     <a href="https://github.com/rasdar-io/RasdTerm-releases/releases/latest">
       <img src="https://img.shields.io/github/v/release/rasdar-io/RasdTerm-releases?style=flat-square&label=RasdTerm&color=0E9F8E" alt="RasdTerm Latest Release">
@@ -45,7 +45,7 @@
 | Product | Status | Focus | Access |
 | :--- | :--- | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdterm-icon.svg" width="24" align="absmiddle" alt=""> **RasdTerm** | `Available Now` (`v1.0.2`, Free Forever) | Security-first SSH, SFTP, RDP, VNC, Serial & local DevSecOps workstation | [Website](https://rasdar-io.github.io/RasdTerm-releases/) &middot; [Releases](https://github.com/rasdar-io/RasdTerm-releases/releases/latest) |
-| <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdar-one-icon.svg" width="24" align="absmiddle" alt=""> **Rasdar One** | `Coming Soon` | Modular MSP, infrastructure & network operations suite (8 integrated modules) | [Follow Updates on LinkedIn](https://www.linkedin.com/company/rasdar) |
+| <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdar-one-icon.svg" width="24" align="absmiddle" alt=""> **Rasdar One** | `Coming Soon` | Modular MSP, infrastructure & network operations suite (8 integrated modules) | [Website](https://rasdar-one.web.app/) &middot; [LinkedIn](https://www.linkedin.com/company/rasdar) |
 
 ---
 
@@ -113,7 +113,9 @@ Links: [Download Page](https://rasdar-io.github.io/RasdTerm-releases/) &middot; 
 
 | Channel | URL |
 | :--- | :--- |
-| **Product Website** | https://rasdar-io.github.io/RasdTerm-releases/ |
+| **Rasdar Website** | https://rasdar-io.web.app/ |
+| **Rasdar One** | https://rasdar-one.web.app/ |
+| **RasdTerm** | https://rasdar-io.github.io/RasdTerm-releases/ |
 | **Releases & Installers** | https://github.com/rasdar-io/RasdTerm-releases |
 | **LinkedIn** | https://www.linkedin.com/company/rasdar |
 | **GitHub Organization** | https://github.com/rasdar-io |
