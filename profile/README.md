@@ -44,8 +44,8 @@
 
 | Product | Status | Focus | Access |
 | :--- | :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdterm-icon.svg" width="24" align="absmiddle" alt=""> **RasdTerm** | `Available Now` (`v1.0.2`, Free Forever) | Security-first SSH, SFTP, RDP, VNC, Serial & local DevSecOps workstation | [Website](https://rasdar-io.github.io/RasdTerm-releases/) &middot; [Releases](https://github.com/rasdar-io/RasdTerm-releases/releases/latest) |
-| <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdar-one-icon.svg" width="24" align="absmiddle" alt=""> **Rasdar One** | `Coming Soon` | Modular MSP, infrastructure & network operations suite (8 integrated modules) | [Website](https://rasdar-one.web.app/) &middot; [LinkedIn](https://www.linkedin.com/company/rasdar) |
+| <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdterm-icon.svg" width="24" align="absmiddle" alt=""> **RasdTerm** | `Available Now` (`v1.0.2`, Free Forever) | Security-first SSH, SFTP, RDP, VNC, Serial & local DevSecOps workstation | [Website](https://rasdar-io.web.app/rasdterm) &middot; [Releases](https://github.com/rasdar-io/RasdTerm-releases/releases/latest) |
+| <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdar-one-icon.svg" width="24" align="absmiddle" alt=""> **Rasdar One** | `Coming Soon` | Modular MSP, infrastructure & network operations suite (8 integrated modules) | [Website](https://rasdar-io.web.app/one) &middot; [LinkedIn](https://www.linkedin.com/company/rasdar) |
 
 ---
 
@@ -70,7 +70,7 @@ irm https://rasdar-io.github.io/RasdTerm-releases/install.ps1 | iex
 curl -fsSL https://rasdar-io.github.io/RasdTerm-releases/install.sh | bash
 ```
 
-Links: [Download Page](https://rasdar-io.github.io/RasdTerm-releases/) &middot; [Latest Release](https://github.com/rasdar-io/RasdTerm-releases/releases/latest) &middot; [SHA256SUMS.txt](https://github.com/rasdar-io/RasdTerm-releases/releases/latest/download/SHA256SUMS.txt)
+Links: [Download Page](https://rasdar-io.web.app/rasdterm) &middot; [Latest Release](https://github.com/rasdar-io/RasdTerm-releases/releases/latest) &middot; [SHA256SUMS.txt](https://github.com/rasdar-io/RasdTerm-releases/releases/latest/download/SHA256SUMS.txt)
 
 ---
 
@@ -114,8 +114,8 @@ Links: [Download Page](https://rasdar-io.github.io/RasdTerm-releases/) &middot; 
 | Channel | URL |
 | :--- | :--- |
 | **Rasdar Website** | https://rasdar-io.web.app/ |
-| **Rasdar One** | https://rasdar-one.web.app/ |
-| **RasdTerm** | https://rasdar-io.github.io/RasdTerm-releases/ |
+| **RasdTerm** | https://rasdar-io.web.app/rasdterm |
+| **Rasdar One** | https://rasdar-io.web.app/one |
 | **Releases & Installers** | https://github.com/rasdar-io/RasdTerm-releases |
 | **LinkedIn** | https://www.linkedin.com/company/rasdar |
 | **GitHub Organization** | https://github.com/rasdar-io |
