@@ -44,7 +44,7 @@
 
 | Product | Status | Focus | Access |
 | :--- | :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdterm-icon.svg" width="24" align="absmiddle" alt=""> **RasdTerm** | `Available Now` (`v1.0.5`, Free Forever) | Security-first SSH, SFTP, RDP, VNC, Serial & local DevSecOps workstation | [Website](https://rasdar-io.web.app/rasdterm) &middot; [Releases](https://github.com/rasdar-io/RasdTerm-releases/releases/latest) |
+| <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdterm-icon.svg" width="24" align="absmiddle" alt=""> **RasdTerm** | `Available Now` (`v1.0.6`, Free Forever) | Security-first SSH, SFTP, RDP, VNC, Serial & local DevSecOps workstation | [Website](https://rasdar-io.web.app/rasdterm) &middot; [Releases](https://github.com/rasdar-io/RasdTerm-releases/releases/latest) |
 | <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdar-one-icon.svg" width="24" align="absmiddle" alt=""> **Rasdar One** | `Coming Soon` | Modular MSP, infrastructure & network operations suite (8 integrated modules) | [Website](https://rasdar-io.web.app/one) &middot; [LinkedIn](https://www.linkedin.com/company/rasdar) |
 
 ---
@@ -56,7 +56,7 @@
 - **4-Zone Obsidian Cockpit**: Color-coded `PROD`, `STG`, and `DEV` session tabs, Quick Jump (`Ctrl+K`), split layouts (`1x1`, `2x1`, `2x2`), inline Follow-SSH SFTP, and live host telemetry.
 - **Zero-Clipboard Secret Vault & OpenBao (`Ctrl+Alt+V`)**: OS-encrypted local vault (Windows DPAPI, macOS Keychain, Linux Secret Service) plus OpenBao KV v2 support that injects secrets directly into PTY stdin.
 - **Production Safety Guard & Live Masking**: Pre-execution safety guardrails on destructive `PROD` commands paired with real-time terminal secret masking and multi-chunk key redaction in logs.
-- **Fleet Runner, Tunnels & NetTools**: Concurrent multi-host execution with redacted Markdown reports, global `-L` / `-R` / `-D` tunnel control, built-in TCP port scan, DNS, ping, traceroute, Cloud/K8s context HUD, and 27 DevSecOps runbooks.
+- **Fleet Runner, Tunnels & NetTools**: Concurrent multi-host execution with redacted Markdown reports, global `-L` / `-R` / `-D` tunnel control, built-in TCP port scan, DNS, ping, traceroute, Cloud/K8s context HUD, and 52 DevSecOps runbooks across 8 categories.
 
 #### Quick Install (SHA-256 Verified)
 
