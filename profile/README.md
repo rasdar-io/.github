@@ -44,7 +44,7 @@
 
 | Product | Status | Focus | Access |
 | :--- | :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdterm-icon.svg" width="24" align="absmiddle" alt=""> **RasdTerm** | `Available Now` (`v1.0.1`, Free Forever) | Security-first SSH, SFTP, RDP, VNC, Serial & local DevSecOps workstation | [Website](https://rasdar-io.github.io/RasdTerm-releases/) &middot; [Releases](https://github.com/rasdar-io/RasdTerm-releases/releases/latest) |
+| <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdterm-icon.svg" width="24" align="absmiddle" alt=""> **RasdTerm** | `Available Now` (`v1.0.2`, Free Forever) | Security-first SSH, SFTP, RDP, VNC, Serial & local DevSecOps workstation | [Website](https://rasdar-io.github.io/RasdTerm-releases/) &middot; [Releases](https://github.com/rasdar-io/RasdTerm-releases/releases/latest) |
 | <img src="https://raw.githubusercontent.com/rasdar-io/.github/main/assets/rasdar-one-icon.svg" width="24" align="absmiddle" alt=""> **Rasdar One** | `Coming Soon` | Modular MSP, infrastructure & network operations suite (8 integrated modules) | [Follow Updates on LinkedIn](https://www.linkedin.com/company/rasdar) |
 
 ---
