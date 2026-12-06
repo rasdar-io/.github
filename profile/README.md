@@ -62,12 +62,12 @@
 
 ```powershell
 # Windows (PowerShell)
-irm https://rasdar-io.github.io/RasdTerm-releases/install.ps1 | iex
+irm https://rasdar-io.web.app/rasdterm/install.ps1 | iex
 ```
 
 ```bash
 # Linux & macOS (Apple Silicon)
-curl -fsSL https://rasdar-io.github.io/RasdTerm-releases/install.sh | bash
+curl -fsSL https://rasdar-io.web.app/rasdterm/install.sh | bash
 ```
 
 Links: [Download Page](https://rasdar-io.web.app/rasdterm) &middot; [Latest Release](https://github.com/rasdar-io/RasdTerm-releases/releases/latest) &middot; [SHA256SUMS.txt](https://github.com/rasdar-io/RasdTerm-releases/releases/latest/download/SHA256SUMS.txt)
